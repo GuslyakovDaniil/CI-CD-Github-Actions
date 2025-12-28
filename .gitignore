@@ -1,0 +1,28 @@
+# --- Maven (папка сборки) ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# --- Java (логи и классы) ---
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+
+# --- IntelliJ IDEA (настройки среды разработки) ---
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# --- Mac OS (системные файлы) ---
+.DS_Store
+
+# --- Windows (системные файлы) ---
+Thumbs.db
